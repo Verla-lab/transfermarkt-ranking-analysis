@@ -1,0 +1,19 @@
+{
+  "owner": "Verla-lab",
+  "slug": "transfermarkt-ranking-analysis",
+  "title": "Transfermarkt Rankings in Python: Club Value Shares with Ties",
+  "description": "Calculate club shares of listed market value without splitting tied ranks or counting player profiles twice.",
+  "topics": [
+    "python",
+    "transfermarkt",
+    "football-analytics",
+    "sports-data",
+    "csv",
+    "json",
+    "rankings"
+  ],
+  "status": "experimental",
+  "input": "local normalized JSON",
+  "live_tested": false,
+  "engineering_approved": false
+}

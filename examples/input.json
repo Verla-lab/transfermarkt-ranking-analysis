@@ -1,0 +1,50 @@
+{
+  "status": "complete",
+  "top": 2,
+  "records": [
+    {
+      "sku": "P1",
+      "club_id": "East",
+      "rank": 1,
+      "price": 120000000,
+      "currency": "EUR",
+      "category": "market-values"
+    },
+    {
+      "sku": "P2",
+      "club_id": "West",
+      "rank": 2,
+      "price": 90000000,
+      "currency": "EUR",
+      "category": "market-values"
+    },
+    {
+      "sku": "P3",
+      "club_id": "East",
+      "rank": 2,
+      "price": 90000000,
+      "currency": "EUR",
+      "category": "market-values"
+    },
+    {
+      "sku": "P4",
+      "club_id": "North",
+      "rank": 4,
+      "price": 70000000,
+      "currency": "EUR",
+      "category": "market-values"
+    },
+    {
+      "sku": "P3",
+      "club_id": "East",
+      "rank": 2,
+      "price": 90000000,
+      "currency": "EUR",
+      "category": "market-values"
+    },
+    {
+      "category": "player",
+      "sku": "P1"
+    }
+  ]
+}

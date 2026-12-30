@@ -1,0 +1,18 @@
+[
+  {
+    "club_id": "East",
+    "players": 2,
+    "value_eur": 210000000,
+    "share_pct": "70.00",
+    "top": 2,
+    "included": 3
+  },
+  {
+    "club_id": "West",
+    "players": 1,
+    "value_eur": 90000000,
+    "share_pct": "30.00",
+    "top": 2,
+    "included": 3
+  }
+]
